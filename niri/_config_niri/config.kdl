@@ -310,6 +310,16 @@ window-rule {
     open-floating true
 }
 
+window-rule {
+    match app-id="brave-browser"
+    open-maximized true
+}
+
+window-rule {
+    match app-id="dev.zed.Zed"
+    open-maximized true
+}
+
 gestures {
     hot-corners {
         off

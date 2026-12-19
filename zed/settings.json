@@ -48,7 +48,7 @@
   "debugger": {
     "dock": "right",
   },
-  "restore_on_startup": "last_workspace",
+  "restore_on_startup": null,
   "ui_font_weight": 350.0,
   "buffer_font_weight": 350.0,
   "terminal": {
